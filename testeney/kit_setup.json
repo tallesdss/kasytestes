@@ -1,0 +1,37 @@
+{
+  "appName": "testeney",
+  "bundleId": "com.testeney.app",
+  "backendProvider": "supabase",
+  "functionsRegion": "us-central1",
+  "subscriptionModule": true,
+  "stripeModule": true,
+  "feedbackModule": true,
+  "useFirebaseAuth": true,
+  "useFirebaseFirestore": false,
+  "storageProvider": "supabase",
+  "webCompat": true,
+  "revenuecatKeys": {
+    "test": false,
+    "iosProd": false,
+    "androidProd": false
+  },
+  "internationalization": true,
+  "useSentry": true,
+  "withOnboarding": true,
+  "remoteConfigProvider": null,
+  "analyticsProvider": "mixpanel",
+  "anonymousSignup": true,
+  "withFacebookPixel": false,
+  "socialAuthList": [
+    "google",
+    "googlePlay",
+    "facebook",
+    "apple"
+  ],
+  "firebaseProjectId": "testeney-pp49bm",
+  "supabaseProjectId": "rkkcuamyhimgijfumzyp",
+  "withDashboard": false,
+  "supabasePublishableKey": "YOUR_SUPABASE_PUBLISHABLE_KEY",
+  "templateVersion": "1.0.0",
+  "cliVersion": "1.50.7"
+}

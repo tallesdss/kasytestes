@@ -1,0 +1,34 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "testeney (desenv)",
+      "request": "launch",
+      "type": "dart",
+      "args": [
+        "--dart-define=ENV=dev",
+        "--dart-define=BACKEND_URL=YOUR_SUPABASE_URL",
+        "--dart-define=SUPABASE_TOKEN=YOUR_SUPABASE_TOKEN",
+        "--dart-define=RC_ANDROID_API_KEY=YOUR_REVENUECAT_ANDROID_KEY",
+        "--dart-define=RC_IOS_API_KEY=YOUR_REVENUECAT_IOS_KEY",
+        "--dart-define=MIXPANEL_TOKEN=YOUR_MIXPANEL_TOKEN",
+        "--dart-define=AI_CHAT_ENDPOINT=https://rkkcuamyhimgijfumzyp.supabase.co/functions/v1/ai-chat"
+      ]
+    },
+    {
+      "name": "testeney (prod)",
+      "request": "launch",
+      "type": "dart",
+      "args": [
+        "--dart-define=ENV=prod",
+        "--dart-define=BACKEND_URL=YOUR_SUPABASE_URL",
+        "--dart-define=SUPABASE_TOKEN=YOUR_SUPABASE_TOKEN",
+        "--dart-define=RC_ANDROID_API_KEY=YOUR_REVENUECAT_ANDROID_KEY",
+        "--dart-define=RC_IOS_API_KEY=YOUR_REVENUECAT_IOS_KEY",
+        "--dart-define=SENTRY_DSN=YOUR_SENTRY_DSN",
+        "--dart-define=MIXPANEL_TOKEN=YOUR_MIXPANEL_TOKEN",
+        "--dart-define=AI_CHAT_ENDPOINT=https://rkkcuamyhimgijfumzyp.supabase.co/functions/v1/ai-chat"
+      ]
+    }
+  ]
+}

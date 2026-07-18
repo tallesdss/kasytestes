@@ -1,0 +1,1 @@
+export 'package:testeney/features/subscriptions/ui/component/paywall_compare_config.dart';

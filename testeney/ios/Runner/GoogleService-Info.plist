@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>1099028708792-eootjm8ucirbu4h22e6qah0o5r90n0ei.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.1099028708792-eootjm8ucirbu4h22e6qah0o5r90n0ei</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>1099028708792-lfdbjve012m7bsoatpeccikm8o8earbo.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyDmFmtCz5_-Gw6TtEFDFSM4fN9JemdQPnA</string>
+	<key>GCM_SENDER_ID</key>
+	<string>1099028708792</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.testeney.app</string>
+	<key>PROJECT_ID</key>
+	<string>testeney-pp49bm</string>
+	<key>STORAGE_BUCKET</key>
+	<string>testeney-pp49bm.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:1099028708792:ios:b3ea37251710471dd9e34d</string>
+</dict>
+</plist>
