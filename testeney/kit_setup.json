@@ -31,7 +31,7 @@
   "firebaseProjectId": "testeney-pp49bm",
   "supabaseProjectId": "rkkcuamyhimgijfumzyp",
   "withDashboard": false,
-  "supabasePublishableKey": "YOUR_SUPABASE_PUBLISHABLE_KEY",
+  "supabasePublishableKey": "sb_secret_uwpDzGh84odloW_Kx1711g_ALjLAT0w",
   "templateVersion": "1.0.0",
   "cliVersion": "1.50.7"
 }

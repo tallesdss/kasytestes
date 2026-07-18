@@ -7,8 +7,8 @@
       "type": "dart",
       "args": [
         "--dart-define=ENV=dev",
-        "--dart-define=BACKEND_URL=YOUR_SUPABASE_URL",
-        "--dart-define=SUPABASE_TOKEN=YOUR_SUPABASE_TOKEN",
+        "--dart-define=BACKEND_URL=https://rkkcuamyhimgijfumzyp.supabase.co",
+        "--dart-define=SUPABASE_TOKEN=sb_secret_uwpDzGh84odloW_Kx1711g_ALjLAT0w",
         "--dart-define=RC_ANDROID_API_KEY=YOUR_REVENUECAT_ANDROID_KEY",
         "--dart-define=RC_IOS_API_KEY=YOUR_REVENUECAT_IOS_KEY",
         "--dart-define=MIXPANEL_TOKEN=YOUR_MIXPANEL_TOKEN",
@@ -21,8 +21,8 @@
       "type": "dart",
       "args": [
         "--dart-define=ENV=prod",
-        "--dart-define=BACKEND_URL=YOUR_SUPABASE_URL",
-        "--dart-define=SUPABASE_TOKEN=YOUR_SUPABASE_TOKEN",
+        "--dart-define=BACKEND_URL=https://rkkcuamyhimgijfumzyp.supabase.co",
+        "--dart-define=SUPABASE_TOKEN=sb_secret_uwpDzGh84odloW_Kx1711g_ALjLAT0w",
         "--dart-define=RC_ANDROID_API_KEY=YOUR_REVENUECAT_ANDROID_KEY",
         "--dart-define=RC_IOS_API_KEY=YOUR_REVENUECAT_IOS_KEY",
         "--dart-define=SENTRY_DSN=YOUR_SENTRY_DSN",
